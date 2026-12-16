@@ -13,7 +13,6 @@ I build applied AI systems and the software around them, from fine-tuning and ev
 | [Talent Market Scout](https://github.com/Shivasai132678/talent-market-scout) | Turns a hiring request into an evidence-linked market brief covering demand, salary, skills and hiring difficulty. Saved live examples include **58 relevant Bangalore postings** and **85 relevant Texas postings**, with the source IDs behind each finding available for audit. |
 | [Red vs Blue AI Arena](https://github.com/Shivasai132678/red-vs-blue-ai-arena) | Live prompt-injection evaluation against Azure AI Content Safety. In a 15-scenario run, the system stopped **9 of 10 attacks**, exposed one social-engineering miss and one false alarm, and stored the evidence behind every decision. |
 | [Deep Retina Grade](https://github.com/Shivasai132678/deep-retina-grade) | PyTorch research prototype for diabetic retinopathy grading. Quadratic weighted kappa fell from **0.87 on APTOS to 0.49 on IDRiD** in external evaluation. Includes explainability, a FastAPI and React interface, and a documented test suite. |
-| [Shiksha Setu](https://github.com/Shivasai132678/Shiksha-Setu) | Attendance and outreach planning prototype covering **900 students across 10 schools**, with transparent triage scoring, ranked field-visit queues and a costed 90-day pilot plan. |
 
 ## Open source
 
