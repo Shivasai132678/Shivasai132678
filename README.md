@@ -1,6 +1,6 @@
 # Shiva Sai Karthikeya Vemula
 
-I build applied AI systems and the software around them, from fine-tuning and evaluating local language models to shipping voice interfaces and full-stack applications. I'm pursuing a B.Tech in AI & ML at Woxsen University in Hyderabad (expected 2027, CGPA 8.83/10) and previously interned as a software developer at Estevia TechSolutions and an AI engineer at Fidisys.
+I build AI systems that automate real workflows — LLM agents, voice interfaces and local models, orchestrated end to end. I'm an AI-native builder and B.Tech AI & ML student at Woxsen University ('27, CGPA 8.83/10), currently interning at Veltris, with previous internships at Fidisys and Estevia TechSolutions.
 
 **Open to full-time applied AI, machine learning and software engineering roles, as well as internships. My university permits me to start a full-time role before graduation.**
 
